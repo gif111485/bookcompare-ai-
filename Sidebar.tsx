@@ -1,0 +1,4 @@
+'use client';
+import Link from 'next/link';import { usePathname } from 'next/navigation';import { BookOpen, GitBranch, Home, Settings, SplitSquareHorizontal } from 'lucide-react';
+const items=[['/','Dashboard',Home],['/books','Książki',BookOpen],['/compare','Porównania',SplitSquareHorizontal],['/graph','Mapa',GitBranch],['/settings','Ustawienia',Settings]] as const;
+export function Sidebar(){const path=usePathname();return <aside className="hidden min-h-screen w-64 border-r bg-white p-4 lg:block"><div className="mb-8 text-xl font-bold">BookCompare <span className="text-brand-500">AI</span></div><nav className="space-y-2">{items.map(([href,label,Icon])=>{const active=path===href;return <Link className={`focus-ring flex items-center gap-3 rounded-xl px-3 py-2 text-sm ${active?'bg-slate-950 text-white':'text-slate-600 hover:bg-slate-100'}`} href={href} key={href}><Icon size={18}/>{label}</Link>})}</nav></aside>}

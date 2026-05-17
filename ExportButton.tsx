@@ -1,0 +1,1 @@
+'use client';import { Download } from 'lucide-react';export function ExportButton(){return <button className="focus-ring inline-flex items-center gap-2 rounded-xl border bg-white px-3 py-2 text-sm hover:bg-slate-50"><Download size={16}/>Eksport PDF / Notion</button>}

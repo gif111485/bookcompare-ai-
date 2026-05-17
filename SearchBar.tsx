@@ -1,0 +1,1 @@
+'use client';export function SearchBar({value,onChange}:{value:string;onChange:(v:string)=>void}){return <input aria-label="Szukaj książek" className="focus-ring w-full rounded-2xl border bg-white px-4 py-3" placeholder="Szukaj po tytule, autorze lub idei..." value={value} onChange={e=>onChange(e.target.value)}/>;}
